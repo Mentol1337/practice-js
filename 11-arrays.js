@@ -1,16 +1,16 @@
-// Вправа 11. Задачи на работу с массивами
+// Вправа 11. Задачі на роботу з масивами
 // Тема: масиви, length, join, forEach, стрілочні функції, методи рядків
 
 // 1. Повернути рядок зі складом сім'ї
-//    showFamily(family) -> 'Семья состоит из: Peter Ann Alex Linda'
+//    showFamily(family) -> 'Сім’я складається з: Peter Ann Alex Linda'
 const family = ['Peter', 'Ann', 'Alex', 'Linda'];
 
 function showFamily(arr) {
     if (arr.length === 0) {           // порожній масив
-        return 'Семья пуста';
+        return 'Сім’я порожня';
     }
     let newArray = arr.join(' ');     // join з'єднує елементи масиву в рядок через пробіл
-    let str = `Семья состоит из: ${newArray}`;
+    let str = `Сім’я складається з: ${newArray}`;
     return str;
 }
 

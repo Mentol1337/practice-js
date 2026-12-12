@@ -1,12 +1,12 @@
-// Вправа 8. (*) Продвинутые задания на использование функций
+// Вправа 8. (*) Просунуті завдання на використання функцій
 // Тема: функції, перевірка аргументів, switch, Math.floor, Math.max
 
 // 1. Перевести хвилини в години і хвилини
-//    getTimeFromMinutes(150) -> 'Это 2 часа и 30 минут'
+//    getTimeFromMinutes(150) -> 'Це 2 години і 30 хвилин'
 function getTimeFromMinutes(arg) {
     // Аргумент має бути цілим невід'ємним числом
     if (arg < 0 || !Number.isInteger(arg) || typeof(arg) !== 'number') {
-        return 'Ошибка, проверьте данные';
+        return 'Помилка, перевірте дані';
     }
 
     let hours = Math.floor(arg / 60); // цілі години, округлення вниз
@@ -14,24 +14,24 @@ function getTimeFromMinutes(arg) {
 
     let total = '';
 
-    // switch підбирає правильне закінчення слова «час»
+    // switch підбирає правильне закінчення слова «година»
     switch (hours) {
         case 0:
-            total = 'часов';
+            total = 'годин';
             break;
         case 1:
-            total = 'час';
+            total = 'година';
             break;
         case 2:
         case 3:
         case 4:
-            total = 'часа'; // для 2, 3, 4 однакове закінчення
+            total = 'години'; // для 2, 3, 4 однакове закінчення
             break;
         default:
-            total = 'часов';
+            total = 'годин';
     }
 
-    return `Это ${hours} ${total} и ${minutes} минут`;
+    return `Це ${hours} ${total} і ${minutes} хвилин`;
 }
 
 // 2. Знайти найбільше з чотирьох чисел
